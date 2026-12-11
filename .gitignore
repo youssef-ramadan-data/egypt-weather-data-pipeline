@@ -1,0 +1,27 @@
+
+# Python environment
+dbt_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Airflow logs
+logs/
+
+# Sensitive configuration
+compose.yaml
+
+# Generated weather output
+weather_data.json
+
+# Local logs
+*.log
+monitor_error.txt
+
+# IDE
+.vscode/
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
