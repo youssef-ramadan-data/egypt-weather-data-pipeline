@@ -143,3 +143,14 @@ This project demonstrates practical Data Engineering concepts, including:
 Youssef Ramadan
 
 **GitHub:** [youssef-ramadan-data](https://github.com/youssef-ramadan-data)
+
+## Project Screenshots
+
+### Airflow Pipeline
+![Airflow Success](screenshots/airflow_success.png)
+
+### PostgreSQL Database Results
+![Database Results](screenshots/database_results.png)
+
+### Python ETL Code
+![Python ETL](screenshots/python_etl.png)
